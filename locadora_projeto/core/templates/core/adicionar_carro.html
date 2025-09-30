@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Adicionar Novo Carro</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        form { display: flex; flex-direction: column; max-width: 400px; }
+        p { display: flex; flex-direction: column; }
+        button { margin-top: 1em; }
+    </style>
+</head>
+<body>
+    <h1>Adicionar Novo Carro</h1>
+    <form method="post">
+        {% csrf_token %} {{ form.as_p }} <button type="submit">Salvar Carro</button>
+    </form>
+</body>
+</html>
